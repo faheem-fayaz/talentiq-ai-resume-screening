@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { api } from "../lib/api";
 import { useToast } from "../components/ui/toast-context";
-import { Spinner } from "../components/ui/bits";
+import { Loading, Spinner } from "../components/ui/bits";
 
 const COMPONENTS = ["skills", "experience", "education", "projects", "keywords"];
 
